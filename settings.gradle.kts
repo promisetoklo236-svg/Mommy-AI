@@ -1,4 +1,4 @@
-xpluginManagement {
+pluginManagement {
     repositories {
         google()
         mavenCentral()
@@ -16,6 +16,3 @@ dependencyResolutionManagement {
 
 rootProject.name = "MommyAI"
 include(":app")
-
-nano build.gradle.kts
-
